@@ -1,0 +1,12 @@
+[project]
+name = "eyelink-analysis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pylinker",
+]
+
+[tool.uv.sources]
+pylinker = { path = "../pylinker", editable = true }
