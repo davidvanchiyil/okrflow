@@ -21,15 +21,9 @@ uv sync --locked
 uv run jupyter lab analysis.ipynb
 ```
 
-<<<<<<< HEAD
-Start JupyterLab with `uv run jupyter lab`, then select **Python (okrflow)** as the notebook kernel.
-### OR
-### Using Python and pip
-=======
 JupyterLab will open in your browser with `analysis.ipynb`. Keep the terminal running while using the notebook.
 
 ### Option 2: Using Python and pip
->>>>>>> 98e39e1 (update README.md and add requirements.txt)
 
 Install Python 3.12 first.
 
@@ -42,9 +36,6 @@ python -m pip install -r requirements.txt
 python -m jupyterlab analysis.ipynb
 ```
 
-<<<<<<< HEAD
-If on Windows, activate the environment with `.venv\Scripts\activate` instead of the `source` command. Start JupyterLab with `jupyter lab` and choose **Python (okrflow)** as the kernel.
-=======
 **Windows PowerShell:**
 
 ```powershell
@@ -87,4 +78,3 @@ python -m jupyterlab analysis.ipynb
 ```powershell
 .\.venv\Scripts\python.exe -m jupyterlab analysis.ipynb
 ```
->>>>>>> 98e39e1 (update README.md and add requirements.txt)
