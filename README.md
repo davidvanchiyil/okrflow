@@ -18,6 +18,9 @@ With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv sync --locked
+```
+Then open and run `analysis.ipynb` in your IDE, OR run the notebook through JupyterLab directly in your browser using:
+```sh
 uv run jupyter lab analysis.ipynb
 ```
 
@@ -33,7 +36,11 @@ Install Python 3.12 first.
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python -m jupyterlab analysis.ipynb
+```
+
+Then open and run `analysis.ipynb` in your IDE, OR run the notebook through JupyterLab directly in your browser using:
+```sh
+uv run jupyter lab analysis.ipynb
 ```
 
 **Windows PowerShell:**
