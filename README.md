@@ -19,7 +19,7 @@ uv run python -m ipykernel install --user --name okrflow --display-name "Python 
 ```
 
 Start JupyterLab with `uv run jupyter lab`, then select **Python (okrflow)** as the notebook kernel.
-
+### OR
 ### Using Python and pip
 
 With Python 3.12 installed, create and activate a virtual environment, then install the project and notebook dependencies:
@@ -32,4 +32,4 @@ python -m pip install -e ".[dev]"
 python -m ipykernel install --user --name okrflow --display-name "Python (okrflow)"
 ```
 
-On Windows, activate the environment with `.venv\Scripts\activate` instead of the `source` command. Start JupyterLab with `jupyter lab` and choose **Python (okrflow)** as the kernel.
+If on Windows, activate the environment with `.venv\Scripts\activate` instead of the `source` command. Start JupyterLab with `jupyter lab` and choose **Python (okrflow)** as the kernel.
