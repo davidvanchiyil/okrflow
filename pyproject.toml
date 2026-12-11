@@ -7,9 +7,14 @@ requires-python = ">=3.12"
 dependencies = [
     "ipympl>=0.10.0",
     "ipywidgets>=8.1.9",
-    "pylinker",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.4",
+    "pandas>=3.1.2",
     "scipy>=1.18.1",
 ]
 
-[tool.uv.sources]
-pylinker = { path = "../pylinker", editable = true }
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.7",
+]
