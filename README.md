@@ -48,33 +48,11 @@ JupyterLab will open in your browser with `analysis.ipynb`. Keep the terminal ru
 
 ## Running the analysis
 
+Open `analysis.ipynb`.
+
 Use the Python kernel from this project’s `.venv` environment if prompted to select a kernel.
 
 Update the notebook’s data paths to point to your own data files before running the relevant analysis cells. Downloading this repository does not provide access to separately stored research data.
 
 Run the setup and function-definition cells first, then the analysis section you want to use.
 
-## Opening the notebook again
-
-Open a terminal in the repository folder.
-
-If you installed with uv:
-
-```sh
-uv run jupyter lab analysis.ipynb
-```
-
-If you installed with pip, use the commands below.
-
-**macOS/Linux:**
-
-```sh
-source .venv/bin/activate
-python -m jupyterlab analysis.ipynb
-```
-
-**Windows PowerShell:**
-
-```powershell
-.\.venv\Scripts\python.exe -m jupyterlab analysis.ipynb
-```
